@@ -1,0 +1,59 @@
+
+body
+{
+    background-color: rgb(229, 223, 223);
+}
+h1
+{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 0;
+    font-family: Cambria;
+    font-weight: 100;
+}
+#type
+{
+    margin-left: 10px;
+    font-size: 15px;
+    margin-top: 5px;
+    font-family: Courier new;
+
+}
+select
+{
+    position: absolute;
+    margin-left: 550px;    
+    margin-top: 2px;
+    font-size: 10px;
+    font-family: courier new;
+}
+
+#text
+{
+    margin-top: 30px;
+    margin-left: 10px;
+    overflow-y: scroll;
+    border-radius: 10px;
+}
+#text:hover{
+    box-shadow: 2px 2px 20px rgb(110, 112, 112);
+}
+#output
+{
+    height: 150px;
+    width: 82.6%;
+    background-color: rgb(88, 87, 87);
+    margin-left: 10px;
+    margin-top: 20px;
+    color: white;
+    font-size: 15px ;
+    padding: 10px;
+}
+#compile
+{
+    margin: 10px;
+    border:2px solid rgb(88, 86, 86);
+    color: rgb(75, 73, 73);
+    border-radius: 5px;
+    /* border: 1px solid; */
+}
